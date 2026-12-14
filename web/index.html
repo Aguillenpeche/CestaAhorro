@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#fcfcf9" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Cesta Ahorro" />
+    <meta
+      name="description"
+      content="Escanea etiquetas, compara los precios que guardas y organiza tu compra por supermercado."
+    />
+    <title>Cesta Ahorro · Mi lista</title>
+    <link rel="icon" type="image/svg+xml" href="./marca.svg" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <link rel="manifest" href="./app.webmanifest" />
+    <link rel="preload" href="./manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./gestos.js"></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap top">
+        <a class="brand" href="#lista" aria-label="Cesta Ahorro, mi lista"
+          ><img width="40" height="40" alt="" src="./marca.svg" /><span>Cesta<span>Ahorro</span></span></a
+        >
+        <nav aria-label="Secciones principales">
+          <a href="#lista" data-tab="lista"><i data-icon="list-checks"></i>Mi lista</a>
+          <a href="#precios" data-tab="precios"><i data-icon="tags"></i>Precios</a>
+          <a href="#tiendas" data-tab="tiendas"><i data-icon="store"></i>Tiendas</a>
+        </nav>
+        <div class="tools">
+          <button class="round" data-do="help" aria-label="Cómo funciona" title="Cómo funciona">
+            <i data-icon="circle-help"></i>
+          </button>
+          <button class="round" data-do="settings" aria-label="Ajustes y datos" title="Ajustes y datos">
+            <i data-icon="settings"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="app"><noscript>Activa JavaScript para usar Cesta Ahorro.</noscript></main>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <input id="camera" type="file" accept="image/*" capture="environment" hidden />
+    <input id="gallery" type="file" accept="image/*" hidden />
+    <input id="backup" type="file" accept=".json,application/json" hidden />
+    <input id="merge" type="file" accept=".json,application/json" hidden />
+    <input id="barcode" type="file" accept="image/*" capture="environment" hidden />
+  </body>
+</html>
