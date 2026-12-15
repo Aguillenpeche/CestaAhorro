@@ -742,7 +742,7 @@ function settings() {
     <h3 class="subtitle">Aplicación</h3>
     <div class="stack">${button('installation', 'Instalación y uso sin conexión', 'smartphone', 'button light')}${button('help', 'Cómo funciona', 'circle-help', 'button light')}</div>
     <p class="privacy">${icon('shield-check', 19)} La lectura es local. Las fotos no se envían a ningún servicio de reconocimiento.</p>
-    <p class="muted">Cesta Ahorro · Versión 1.0.1 · <a target="_blank" rel="noopener" href="./licencias.txt">Licencias</a></p>`,
+    <p class="muted">Cesta Ahorro · Versión 1.0.2 · <a target="_blank" rel="noopener" href="./licencias.txt">Licencias</a></p>`,
   );
 }
 function validate(raw) {

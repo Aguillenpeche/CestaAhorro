@@ -1,7 +1,7 @@
 {
   "name": "cesta-ahorro",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Lista de la compra y comparador de precios de supermercado con lector de etiquetas en el dispositivo",
   "scripts": {

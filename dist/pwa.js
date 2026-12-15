@@ -5,7 +5,13 @@ async function connect() {
   let controlled = !!service.controller;
   let pending = false;
   let active = false;
-  const markActive = () => { active = true; };
+  let rest;
+  // Tras unos segundos sin tocar la pantalla se puede aplicar la nueva versión.
+  const markActive = () => {
+    active = true;
+    clearTimeout(rest);
+    rest = setTimeout(() => { active = false; applyUpdate(); }, 4000);
+  };
   for (const type of ['pointerdown', 'keydown', 'input']) {
     window.addEventListener(type, markActive, true);
   }
