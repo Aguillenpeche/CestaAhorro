@@ -1679,3 +1679,23 @@ label.ean input {
 .sheetbody h3.subtitle {
   margin-top: 22px;
 }
+
+/* Textos de ayuda de Ajustes: separados de los botones y legibles */
+.sheetbody .nota-ajuste {
+  margin: 12px 2px 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--sub);
+}
+.sheetbody .nota-ajuste.arriba {
+  margin: 0 2px 14px;
+}
+.sheetbody .switch + .nota-ajuste {
+  margin-top: 8px;
+}
+.sheetbody h3.subtitle {
+  margin: 28px 0 10px;
+}
+.sheetbody .privacy {
+  margin-top: 28px;
+}

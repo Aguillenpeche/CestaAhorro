@@ -727,19 +727,22 @@ function help() {
 function settings() {
   sheet(
     'Ajustes y datos',
-    `<p class="lead">Tus datos se guardan en este navegador. Exporta una copia para conservarlos si cambias de móvil o borras los datos de navegación.</p>
+    `<p class="lead">Tus productos, precios y tiendas se guardan solo en este móvil.</p>
     <h3 class="subtitle">Ubicación</h3>
     <label class="inline switch"><input type="checkbox" id="gps-toggle" ${state.gps ? 'checked' : ''}> Guardar la ubicación con cada precio</label>
-    <p class="fieldhint">Sirve para reconocer la tienda en la que estás. La ubicación se queda en tu móvil y solo sale de él si compartes tus precios.</p>
-    <h3 class="subtitle">Compartir precios con otras personas</h3>
-    <p class="lead">Los precios caducan pronto. Si varias personas comparten lo que anotan, la comparación está al día.</p>
+    <p class="nota-ajuste">Sirve para reconocer la tienda en la que estás. La ubicación no sale de tu móvil salvo que compartas tus precios.</p>
+    <h3 class="subtitle">Compartir precios</h3>
+    <p class="nota-ajuste arriba">Los precios cambian a menudo. Si varias personas comparten lo que anotan, la comparación está al día.</p>
     <div class="stack">${button('share-prices', 'Enviar mis precios', 'users', 'button primary')}${button('merge-prices', 'Añadir precios recibidos', 'archive-restore', 'button light')}</div>
-    <p class="fieldhint">Al añadir precios recibidos no se borra nada tuyo: se suman a tus productos, emparejados por código de barras o por nombre y formato.</p>
-    <h3 class="subtitle">Copia y aplicación</h3>
-    <div class="stack">${button('installation', 'Instalación y uso sin conexión', 'smartphone', 'button light')}${button('download', 'Descargar una copia', 'download', 'button light')}${button('upload', 'Restaurar una copia', 'upload', 'button light')}
-    ${button('help', 'Cómo funciona', 'circle-help', 'button light')}</div>
+    <p class="nota-ajuste">Los precios recibidos se suman a los tuyos sin borrar nada. Cada producto se empareja por su código de barras o por nombre y formato.</p>
+    <h3 class="subtitle">Copia de seguridad</h3>
+    <p class="nota-ajuste arriba">Guarda una copia para no perder tus datos si cambias de móvil o borras los datos del navegador.</p>
+    <div class="stack">${button('download', 'Descargar una copia', 'download', 'button light')}${button('upload', 'Restaurar una copia', 'upload', 'button light')}</div>
+    <p class="nota-ajuste">Al restaurar una copia, sus datos sustituyen a los que tienes ahora en el móvil.</p>
+    <h3 class="subtitle">Aplicación</h3>
+    <div class="stack">${button('installation', 'Instalación y uso sin conexión', 'smartphone', 'button light')}${button('help', 'Cómo funciona', 'circle-help', 'button light')}</div>
     <p class="privacy">${icon('shield-check', 19)} La lectura es local. Las fotos no se envían a ningún servicio de reconocimiento.</p>
-    <p class="muted">Cesta Ahorro · Versión 1.0 · <a target="_blank" rel="noopener" href="./licencias.txt">Licencias</a></p>`,
+    <p class="muted">Cesta Ahorro · Versión 1.0.1 · <a target="_blank" rel="noopener" href="./licencias.txt">Licencias</a></p>`,
   );
 }
 function validate(raw) {
